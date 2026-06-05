@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Montserrat", "Inter", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-bg: #F9F9F4;
+  --color-brand-teal: #004D40;
+  --color-brand-accent: #26A69A;
+  
+  --color-teal-50: #f0fdfa;
+  --color-teal-100: #ccfbf1;
+  --color-teal-200: #99f6e4;
+  --color-teal-300: #5eead4;
+  --color-teal-400: #2dd4bf;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #004D40;
+  --color-teal-850: #00332a;
+  --color-teal-950: #00221c;
+  --color-teal-980: #00110e;
+}
+
+/* Elegant keyframe for dynamic gradient glow */
+@keyframes loading-bar {
+  0% { left: -50%; }
+  100% { left: 100%; }
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F9F9F4;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F9F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #004D40;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #26A69A;
+}
